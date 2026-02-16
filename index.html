@@ -1,31 +1,48 @@
 <!DOCTYPE html>
-<html kang="en">
+<html lang="en">
 <head>
-    <title>Travel Bloom</title>
-    <link rel="stylesheet" href="./travel_recommendation.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Travel Bloom</title>
+  <link rel="stylesheet" href="./travel_recommendation.css">
 </head>
 <body>
-    <nav><h1>Travel Bloom</h1>
-        <ul>
-          <li><a href="./index.html" id="home">Home </a></li>
-          <li><a href="./travel_about.html" id="about">About Us </a></li>
-          <li><a href="./travel_contact.html" id="contact">Contact Us </a></li>
-          <li><input type="text" id="conditionInput" placeholder="Enter a destination or keyword">  </li>
-          <li><button id='btnSearch'>Search</button></li>
-          <li><button id='btnReset' onclick="btnReset()">Reset</button></li>
-        </ul>
-    </nav>
+  <nav>
+    <h1>Travel Bloom</h1>
+    <ul>
+      <li><a href="./index.html" id="home">Home</a></li>
+      <li><a href="./travel_about.html" id="about">About Us</a></li>
+      <li><a href="./travel_contact.html" id="contact">Contact Us</a></li>
+      <li><input type="text" id="conditionInput" placeholder="Enter a destination or keyword"></li>
+      <li><button id="btnSearch">Search</button></li>
+      <!-- If you keep inline onclick, we will expose the function on window in JS -->
+      <li><button id="btnReset" onclick="btnReset()">Reset</button></li>
+    </ul>
+  </nav>
+
+<div class="layout">
     <div id="destination">
-        <h1>DESTINATION</h1>
-        <p>It encourages exploration of unfamiliar territories, embracing diverse cultures and landscapes, while pursuing the desired destination that captivates the heart and ignites a sense of wonder.</p><br><br>
-        <button onclick="bookNow()">Book Now</button>
+        <!-- Your left-side content -->
     </div>
-    
+
     <div class="searchCondition">
         <div id="result"></div>
     </div>
-
-    <script src="./travel_recommendation.js"></script>
 </div>
+
+  <div id="destination">
+    <h1>DESTINATION</h1>
+    <p>
+      It encourages exploration of unfamiliar territories, embracing diverse cultures and landscapes, while pursuing the desired destination that captivates the heart and ignites a sense of wonder.
+    </p>
+    <br><br>
+    <button onclick="bookNow()">Book Now</button>
+  </div>
+
+  <div class="searchCondition">
+    <div id="result"></div>
+  </div>
+
+  <script src="./travel_recommendation.js"></script>
 </body>
 </html>
