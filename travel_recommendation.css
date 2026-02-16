@@ -6,7 +6,7 @@
     box-sizing: border-box;
 }
 nav {
-    background-color: #f0f0f0;
+    background-color: #9e69cf;
     padding: 20px;
     display: flex;
     align-items: center;
@@ -33,7 +33,9 @@ nav {
   /* Basic CSS for the form elements */
   body {
     font-family: Arial, sans-serif;
-    /* margin: 20px; */
+    margin: 20px; 
+    background-image: url("Images/background.jpg");
+    background-size: cover;
   }
   
   h1 {
@@ -99,6 +101,7 @@ nav {
     flex-flow: wrap;
     align-content: center;
     align-items: center;
+    justify-content: center;
   }
   
   .skill {
@@ -111,10 +114,11 @@ nav {
     width: 2in;
     font-size: 20px;
     box-shadow: 0 3px 10px gray;
+    background-color: #9e69cf;
   }
   
   .skill img {
-    height: 35px;
+    height: 50px;
     align-items: center;
   }
   
@@ -152,3 +156,4 @@ nav {
     width: 4.5in;
     font-size: 20px;
   } 
+
